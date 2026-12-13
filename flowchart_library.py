@@ -1,4 +1,4 @@
-"""Knowledge Library CLI implementation based on the supplied flowchart."""
+"""Librarian Manager CLI implementation based on the supplied flowchart."""
 
 import json
 import os
@@ -272,7 +272,7 @@ def user_page(database, username):
 def main():
     """Run sign up, sign in, due-date checks, and the user page."""
     database = load_database()
-    print("Knowledge Library")
+    print("Librarian Manager")
 
     while True:
         print("\n1. Sign up")
@@ -288,7 +288,7 @@ def main():
                 check_return_dates(database, username)
                 user_page(database, username)
         elif choice == "3":
-            print("Thank you for using Knowledge Library.")
+            print("Thank you for using Librarian Manager.")
             break
         else:
             print("Choose 1, 2, or 3.")

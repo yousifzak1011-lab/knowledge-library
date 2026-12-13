@@ -1,4 +1,4 @@
-# Knowledge Library Web App
+# Librarian Manager Web App
 
 A browser-based book borrowing and return app. The GitHub Pages entry file is `index.html`.
 

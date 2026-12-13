@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#153f32">
-  <meta name="description" content="Knowledge Library book borrowing and return portal">
-  <title>Knowledge Library</title>
+  <meta name="description" content="Librarian Manager book borrowing and return portal">
+  <title>Librarian Manager</title>
   <style>
     :root {
       color-scheme: light;
@@ -185,7 +185,7 @@
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">KL</div>
         <div>
-          <h1>Knowledge Library</h1>
+          <h1>Librarian Manager</h1>
           <p>Borrow a good read. Return it on time.</p>
         </div>
       </div>
@@ -226,7 +226,7 @@
 
       <section class="view" id="home-view" aria-labelledby="home-title">
         <div class="shop-hero">
-          <div><div class="eyebrow">Knowledge Library · Online collection</div><h2>A better way to discover your next read.</h2><p>Explore books by category, choose your borrowing dates, and keep every return date in one simple place.</p></div>
+          <div><div class="eyebrow">Librarian Manager · Online collection</div><h2>A better way to discover your next read.</h2><p>Explore books by category, choose your borrowing dates, and keep every return date in one simple place.</p></div>
           <button class="button hero-action" id="hero-browse" type="button">Explore the collection</button>
         </div>
         <div class="home-head">
@@ -302,7 +302,7 @@
 
       <section class="view" id="flowchart-view" aria-labelledby="flowchart-title">
         <div class="section-heading"><div class="eyebrow">How the project works</div><h2 class="page-heading" id="flowchart-title">Library Flowchart</h2><p class="subheading">Follow the steps from sign in through borrowing and returning a book.</p></div>
-        <div class="card flow-card"><div class="panel-heading"><div><h3>Program process</h3><p>Standard flowchart symbols show each step and decision.</p></div><a class="button button-light" href="library_flowchart.svg" download>Download Flowchart</a></div><img class="flow-image" src="library_flowchart.svg" alt="Knowledge Library borrowing and return flowchart"></div>
+        <div class="card flow-card"><div class="panel-heading"><div><h3>Program process</h3><p>Standard flowchart symbols show each step and decision.</p></div><a class="button button-light" href="library_flowchart.svg" download>Download Flowchart</a></div><img class="flow-image" src="library_flowchart.svg" alt="Librarian Manager borrowing and return flowchart"></div>
       </section>
 
       <section class="view" id="code-view" aria-labelledby="code-title">
@@ -310,7 +310,7 @@
         <div class="card code-card"><div class="code-toolbar"><strong>flowchart_library.py</strong><a class="button button-light" href="flowchart_library.py" download>Download Python File</a></div><pre class="code-output" id="python-source">Loading Python source…</pre></div>
       </section>
     </main>
-    <footer class="footer">Knowledge Library · A simple book borrowing and return portal</footer>
+    <footer class="footer">Librarian Manager · A simple book borrowing and return portal</footer>
   </div>
 
   <script>
@@ -470,7 +470,7 @@
           delete users[cleanName];
           return;
         }
-        showNotice("Your account was created. Welcome to Knowledge Library.", "success");
+        showNotice("Your account was created. Welcome to Librarian Manager.", "success");
       }
       if (isAdmin && window.prompt("Enter the admin password:") !== ADMIN_PASSWORD) {
         showNotice("Invalid admin password.", "error");
@@ -743,7 +743,7 @@
     byId("change-user").addEventListener("click", changeUser);
     byId("home-no").addEventListener("click", () => {
       if (window.confirm("Would you like to return a book?")) showView("loans-view");
-      else showNotice("Thank you for using Knowledge Library.", "success");
+      else showNotice("Thank you for using Librarian Manager.", "success");
     });
     byId("category-select").addEventListener("change", () => {
       selectedBook = null;
