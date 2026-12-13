@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1860" viewBox="0 0 1300 1860">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34495e"/></marker></defs>
+<rect width="100%" height="100%" fill="#f7faf8"/><text x="650" y="42" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#205b39">KNOWLEDGE LIBRARY - FLOWCHART</text>
+<polyline points="650,128.0 650.0,150" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="650.0,212 650.0,235" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="650.0,305 650,306.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="650,404.0 650.0,438" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="674" y="415" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES</text>
+<polyline points="510.0,355 390,355 390,270 475,270.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="270" y="347" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO - re-enter</text>
+<polyline points="650.0,508 650,515.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="500.0,565 430,565 430,635 250,635 250.0,690" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="435" y="590" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES</text>
+<polyline points="650,615.0 650,650.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="665" y="687" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO</text>
+<polyline points="250.0,760 250.0,790" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="250.0,854 250.0,865" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="250.0,933 250,945.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="250,1045.0 250.0,1080" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="270" y="1065" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO</text>
+<polyline points="110.0,995 20,995 20,899 55,899.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="18" y="983" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES - choose another</text>
+<polyline points="250.0,1150 250,1170.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="250,1270.0 250,1300 250.0,1320" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="270" y="1305" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES</text>
+<polyline points="110.0,1220 20,1220 20,1115 55,1115.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="27" y="1205" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO - correct dates</text>
+<polyline points="250.0,1384 250,1400.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="110.0,1450 20,1450 20,725 55,725.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="25" y="1435" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES</text>
+<polyline points="250,1500.0 250,1510.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="270" y="1508" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO</text>
+<polyline points="250,1610.0 250.0,1680" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="270" y="1657" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES</text>
+<polyline points="390.0,1560 480,1560 480,1352 445,1352.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="455" y="1540" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO - review cart</text>
+<polyline points="250.0,1744 250,1761.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="650,750.0 650.0,810" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="665" y="802" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO</text>
+<polyline points="650.0,880 650,895.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="800.0,700 830,700 830,780 1050,780 1050.0,810" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="810" y="680" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES</text>
+<polyline points="1050.0,880 1050,890.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="1050,990.0 1050.0,1170" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1070" y="1062" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">YES</text>
+<polyline points="1190.0,940 1275,940 1275,1091 1245,1091.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1280" y="930" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">NO</text>
+<polyline points="1050.0,1055 1270,1055 1270,845 1245,845.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1275" y="830" font-family="Arial" font-size="17" font-weight="bold" fill="#205b39">Select another book</text>
+<polyline points="1050.0,1238 1050,1281.0" fill="none" stroke="#34495e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<ellipse cx="650" cy="95" rx="125.0" ry="33.0" fill="#dff1e5" stroke="#24633d" stroke-width="3"/>
+<text x="650" y="101.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">START</text>
+<rect x="475" y="150" width="350" height="62" rx="5" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="650.0" y="187.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Load saved borrower records</text>
+<polygon points="497,235 825,235 803,305 475,305" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="650.0" y="276.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Enter name</text>
+<polygon points="650,306.0 790.0,355 650,404.0 510.0,355" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="650" y="340.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Is the name</text>
+<text x="650" y="362.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">valid?</text>
+<polygon points="497,438 825,438 803,508 475,508" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="650.0" y="468.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Display borrowed books and</text>
+<text x="650.0" y="490.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">days remaining</text>
+<polygon points="650,515.0 800.0,565 650,615.0 500.0,565" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="650" y="571.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Borrow a book?</text>
+<polygon points="650,650.0 800.0,700 650,750.0 500.0,700" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="650" y="706.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Return a book?</text>
+<polygon points="497,810 825,810 803,880 475,880" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="650.0" y="851.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Display thank-you message</text>
+<ellipse cx="650" cy="925" rx="105.0" ry="30.0" fill="#dff1e5" stroke="#24633d" stroke-width="3"/>
+<text x="650" y="931.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">END</text>
+<polygon points="77,690 445,690 423,760 55,760" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="250.0" y="731.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Choose a category</text>
+<polygon points="77,790 445,790 423,854 55,854" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="250.0" y="828.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Display book titles and summaries</text>
+<polygon points="77,865 445,865 423,933 55,933" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="250.0" y="905.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Select a book</text>
+<polygon points="250,945.0 390.0,995 250,1045.0 110.0,995" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="250" y="980.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Already in cart</text>
+<text x="250" y="1002.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">or loan list?</text>
+<polygon points="77,1080 445,1080 423,1150 55,1150" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="250.0" y="1121.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Enter loan dates</text>
+<polygon points="250,1170.0 390.0,1220 250,1270.0 110.0,1220" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="250" y="1205.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Are the dates</text>
+<text x="250" y="1227.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">valid?</text>
+<rect x="55" y="1320" width="390" height="64" rx="5" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="250.0" y="1358.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Add the book to the cart</text>
+<polygon points="250,1400.0 390.0,1450 250,1500.0 110.0,1450" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="250" y="1456.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Add another book?</text>
+<polygon points="250,1510.0 390.0,1560 250,1610.0 110.0,1560" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="250" y="1566.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Confirm borrowing?</text>
+<rect x="55" y="1680" width="390" height="64" rx="5" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="250.0" y="1718.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Save loan records</text>
+<ellipse cx="250" cy="1790" rx="105.0" ry="29.0" fill="#dff1e5" stroke="#24633d" stroke-width="3"/>
+<text x="250" y="1796.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">END</text>
+<polygon points="877,810 1245,810 1223,880 855,880" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="1050.0" y="851.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Select a borrowed book</text>
+<polygon points="1050,890.0 1190.0,940 1050,990.0 910.0,940" fill="#fff4d8" stroke="#a87512" stroke-width="2.5"/>
+<text x="1050" y="925.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Has the loan period</text>
+<text x="1050" y="947.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">ended?</text>
+<polygon points="877,1055 1245,1055 1223,1127 855,1127" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="1050.0" y="1097.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Show return-date reminder</text>
+<rect x="855" y="1170" width="390" height="68" rx="5" fill="#eaf3ec" stroke="#24633d" stroke-width="2.5"/>
+<text x="1050.0" y="1210.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">Remove book and save records</text>
+<ellipse cx="1050" cy="1310" rx="105.0" ry="29.0" fill="#dff1e5" stroke="#24633d" stroke-width="3"/>
+<text x="1050" y="1316.0" text-anchor="middle" font-family="Arial" font-size="17" fill="#203b2b">END</text>
+</svg>
